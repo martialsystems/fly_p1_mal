@@ -1,6 +1,6 @@
 # Agent notes: fly_p1_mal
 
-MIT for original code. FlyWire and MaleCNS remain under their published licenses (typically CC BY 4.0).
+MITNC-1.0 for original code. FlyWire and MaleCNS remain under their published licenses (typically CC BY 4.0).
 
 Question: Does hop-1 GABA from annotated mAL onto the same 88 cells pull the cVA term through W_crit ≈ -1.54, and only then does HD-on / cVA-off become necessary and sufficient?
 
